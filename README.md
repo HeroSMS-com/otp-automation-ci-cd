@@ -290,6 +290,8 @@ There is no silver bullet when it comes to OTP automation: your choice of approa
 
 **Moving an existing suite from SMSPool?** See [SMSPool alternative: moving from the SMSPool API to HeroSMS](docs/smspool-alternative.md) for an endpoint map, a Python adapter and a migration checklist.
 
+**Verification code never arrives in CI?** See [SMS OTP not received in tests: a debugging checklist for E2E and CI](docs/otp-sms-not-received-debugging.md) for nine causes, from E.164 formatting to webhook delivery, with a check and a fix for each.
+
 ## FAQ
 
 **Q: How do I test the webhook logic locally on a developer's machine before deploying to a cloud CI/CD pipeline?**
